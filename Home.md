@@ -6,9 +6,9 @@ So what is a Saga exactly? The basic idea is quite interesting: in a micro-servi
 
 A good example could be an Order processing workflow: in this scenario you have to orchestrate multiple services, doing inventory management, credit check, handling shipping and so on.   
 
-**OpenSleigh** helps by taking care of [distributed transactions](https://www.davidguida.net/improving-microservices-reliability-part-1-two-phase-commit/), keeping track of the global status and managing the whole flow.
+**OpenSleigh** helps by taking care of <a href='https://www.davidguida.net/improving-microservices-reliability-part-1-two-phase-commit/' target='_blank'>distributed transactions</a>, keeping track of the global status and managing the whole flow.
 
-For more details, check the [Use Cases](use-cases/) page.
+For more details, check the [Use Cases](/mizrael/OpenSleigh/wiki/Use-Cases) page.
 
 ## Installation
 The Core module is available [on Nuget](https://www.nuget.org/packages/OpenSleigh/).
