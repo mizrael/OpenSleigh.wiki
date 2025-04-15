@@ -6,7 +6,7 @@ So what is a Saga exactly? The basic idea is quite interesting: in a micro-servi
 
 A good example could be an Order processing workflow: in this scenario you have to orchestrate multiple services, doing inventory management, credit check, handling shipping and so on.   
 
-**OpenSleigh** helps by taking care of <a href='https://www.davidguida.net/improving-microservices-reliability-part-1-two-phase-commit/' target='_blank'>distributed transactions</a>, keeping track of the global status and managing the whole flow.
+**OpenSleigh** helps by taking care of [distributed transactions](https://www.davidguida.net/improving-microservices-reliability-part-1-two-phase-commit/), keeping track of the global status and managing the whole flow.
 
 For more details, check the [Use Cases](/mizrael/OpenSleigh/wiki/Use-Cases) page.
 
@@ -15,17 +15,19 @@ The Core module is available [on Nuget](https://www.nuget.org/packages/OpenSleig
 However, Transport and Persistence packages are necessary to properly use the library.
 
 These are the packages available at the moment:
-## Core
+### Core
 - [Core library](https://www.nuget.org/packages/OpenSleigh/)
 - [In-Memory](https://www.nuget.org/packages/OpenSleigh.InMemory/)
 
-## Persistence
+### Persistence
 - [MongoDB](https://www.nuget.org/packages/OpenSleigh.Persistence.Mongo/)
 - [MSSQL](https://www.nuget.org/packages/OpenSleigh.Persistence.SQLServer/)
 - [PostgreSQL](https://www.nuget.org/packages/OpenSleigh.Persistence.PostgreSQL/)
 
-## Transport
+### Transport
 - [RabbitMQ](https://www.nuget.org/packages/OpenSleigh.Transport.RabbitMQ/)
+
+For an in-depth guide, make sure to check the [How-To](/mizrael/OpenSleigh/wiki/How-To) section.
 
 ## Issues? Questions? Suggestions?
 Feel free to [reach out](https://github.com/mizrael/OpenSleigh/discussions) and tell us what you think!
